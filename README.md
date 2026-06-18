@@ -1,0 +1,2 @@
+# hadronmem-specs
+Platform specifications
